@@ -1,111 +1,153 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Intel: Sustainability Through the Ages</title>
+  <!-- Bootstrap RTL CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
+<body class="bg-light">
+
 
   <!-- Hero Section -->
-  <header class="hero">
+  <header class="hero py-4">
     <!-- Intel Logo -->
     <img src="img/intel-header-logo.svg" alt="Intel Logo" class="hero-logo" />
     <!-- Main Heading -->
-    <h1 class="hero-title">SUSTAINABILITY THROUGH THE AGES</h1>
+    <h1 class="hero-title">Sustainability Through the Ages</h1>
     <div class="hero-underline"></div>
     <!-- Description -->
     <p class="hero-desc">
-      Explore Intel's journey through time, discovering how our commitment
-      to innovation has shaped a more sustainable future for technology 
-      and our planet.
+      Explore Intel's journey through time, discovering how our commitment to innovation has shaped a more sustainable future for technology and our planet.
     </p>
   </header>
+
 
   <!-- Timeline Section -->
   <section class="timeline">
     <div class="timeline-cards">
       <!-- Card 1: 1968 -->
-      <div class="timeline-card">
-        <span class="card-year">1968</span>
-        <span class="card-title">Intel Founded</span>
-        <img src="img/1.jpg" alt="Intel Founded" class="card-img" />
-        <div class="card-info">
-          Robert Noyce and Gordon Moore rename the newly formed company 
-          NM Electronics to Intel Corporation, laying the foundation for 
-          decades of technological innovation.
-        </div>
+      <div class="timeline-card text-end">
+          <span class="card-year fw-bold">1968</span>
+          <span class="card-title">Intel Founded</span>
+          <img src="img/1.jpg" alt="Intel Founded" class="card-img card-img-top rounded" />
+          <div class="card-info card-body">
+            Robert Noyce and Gordon Moore rename the newly formed company NM Electronics to Intel Corporation, laying the foundation for decades of technological innovation.
+          </div>
       </div>
       <!-- Card 2: 1971 -->
-      <div class="timeline-card">
-        <span class="card-year">1971</span>
-        <span class="card-title">First Microprocessor</span>
-        <img src="img/2.jpg" alt="First Microprocessor" class="card-img" />
-        <div class="card-info">
-          Intel debuts the 4004, the world's first commercial microprocessor, 
-          igniting the microprocessor revolution and propelling the future 
-          of computing devices.
-        </div>
+      <div class="timeline-card text-end">
+          <span class="card-year fw-bold">1971</span>
+          <span class="card-title">First Microprocessor</span>
+          <img src="img/2.jpg" alt="First Microprocessor" class="card-img card-img-top rounded" />
+          <div class="card-info card-body">
+            Intel debuts the 4004, the world's first commercial microprocessor, igniting the microprocessor revolution and propelling the future of computing devices.
+          </div>
       </div>
       <!-- Card 3: 1978 -->
-      <div class="timeline-card">
-        <span class="card-year">1978</span>
-        <span class="card-title">8086 Processor</span>
-        <img src="img/3.jpg" alt="8086 Processor" class="card-img" />
-        <div class="card-info">
-          Launch of the 8086 processor, establishing the x86 architecture 
-          that drives countless PCs and servers in the modern era.
-        </div>
+      <div class="timeline-card text-end">
+          <span class="card-year fw-bold">1978</span>
+          <span class="card-title">8086 Processor</span>
+          <img src="img/3.jpg" alt="8086 Processor" class="card-img card-img-top rounded" />
+          <div class="card-info card-body">
+            Launch of the 8086 processor, establishing the x86 architecture that drives countless PCs and servers in the modern era.
+          </div>
       </div>
       <!-- Card 4: 1985 -->
-      <div class="timeline-card">
-        <span class="card-year">1985</span>
-        <span class="card-title">386 Processor</span>
-        <img src="img/4.jpg" alt="386 Processor" class="card-img" />
-        <div class="card-info">
-          Intel introduces the 386 processor with 32-bit architecture, 
-          ushering in a new era of performance and multitasking for 
-          personal computers.
-        </div>
+      <div class="timeline-card text-end">
+          <span class="card-year fw-bold">1985</span>
+          <span class="card-title">386 Processor</span>
+          <img src="img/4.jpg" alt="386 Processor" class="card-img card-img-top rounded" />
+          <div class="card-info card-body">
+            Intel introduces the 386 processor with 32-bit architecture, ushering in a new era of performance and multitasking for personal computers.
+          </div>
       </div>
       <!-- Card 5: 2006 -->
-      <div class="timeline-card">
-        <span class="card-year">2006</span>
-        <span class="card-title">Peak GHG Emissions</span>
-        <img src="img/1.jpg" alt="Peak GHG Emissions" class="card-img" />
-        <div class="card-info">
-          This year marks Intel's highest annual greenhouse gas emissions 
-          for operations. Over subsequent years, Intel invests heavily in 
-          chemical abatement, renewable energy, and energy-efficient 
-          manufacturing to reverse this trend.
-        </div>
+      <div class="timeline-card text-end">
+          <span class="card-year fw-bold">2006</span>
+          <span class="card-title">Peak GHG Emissions</span>
+          <img src="img/1.jpg" alt="Peak GHG Emissions" class="card-img card-img-top rounded" />
+          <div class="card-info card-body">
+            This year marks Intel's highest annual greenhouse gas emissions for operations. Over subsequent years, Intel invests heavily in chemical abatement, renewable energy, and energy-efficient manufacturing to reverse this trend.
+          </div>
       </div>
       <!-- Card 8: 2023 -->
-      <div class="timeline-card">
-        <span class="card-year">2023</span>
-        <span class="card-title">Renewable Electricity</span>
-        <img src="img/2.jpg" alt="Renewable Electricity" class="card-img" />
-        <div class="card-info">
-          The company achieves 99% renewable electricity usage worldwide, 
-          helping to drastically lower carbon emissions and driving progress 
-          toward Intel's long-term sustainability goals.
-        </div>
+      <div class="timeline-card text-end">
+          <span class="card-year fw-bold">2023</span>
+          <span class="card-title">Renewable Electricity</span>
+          <img src="img/2.jpg" alt="Renewable Electricity" class="card-img card-img-top rounded" />
+          <div class="card-info card-body">
+            The company achieves 99% renewable electricity usage worldwide, helping to drastically lower carbon emissions and driving progress toward Intel's long-term sustainability goals.
+          </div>
       </div>
-  
       <!-- Card 9: 2024 -->
-      <div class="timeline-card">
-        <span class="card-year">2024</span>
-        <span class="card-title">Sustainability Summit</span>
-        <img src="img/3.jpg" alt="Sustainability Summit" class="card-img" />
-        <div class="card-info">
-          Intel hosts its first Sustainability Summit, uniting suppliers, 
-          government officials, and industry leaders to collaborate on 
-          next-generation sustainable semiconductor manufacturing.
-        </div>
+      <div class="timeline-card text-end">
+          <span class="card-year fw-bold">2024</span>
+          <span class="card-title">Sustainability Summit</span>
+          <img src="img/3.jpg" alt="Sustainability Summit" class="card-img card-img-top rounded" />
+          <div class="card-info card-body">
+            Intel hosts its first Sustainability Summit, uniting suppliers, government officials, and industry leaders to collaborate on next-generation sustainable semiconductor manufacturing.
+          </div>
       </div>
     </div>
-    <p class="timeline-instructions">Scroll to view timeline | Hover over cards to learn more!</p>
+    <p class="timeline-instructions text-end mt-3">Scroll to view timeline | Hover over cards to learn more!</p>
   </section>
+
+  <!-- 3-Column Content Section -->
+  <section class="container bg-light py-4 px-4">
+    <div class="row">
+      <!-- Column 1 -->
+      <div class="col-md-4 mb-4">
+        <h2>RISE Strategy</h2>
+        <p>
+          Under its RISE (Responsible, Inclusive, Sustainable, Enabling) strategy, Intel sets ambitious 2030 goals, including driving industry-wide progress on climate action, water stewardship, and waste reduction.
+        </p>
+        <!-- Learn More Button -->
+        <a href="#" class="btn btn-outline-primary">Learn More</a>
+      </div>
+      <!-- Column 2 -->
+      <div class="col-md-4 mb-4">
+        <h2>Commitment</h2>
+        <p>
+          In 2022, Intel pledged to achieve net-zero greenhouse gas emissions (Scope 1 and 2) by 2040. This commitment builds on decades of environmental initiatives and partnerships across the semiconductor industry.
+        </p>
+        <!-- Learn More Button -->
+        <a href="#" class="btn btn-outline-primary">Learn More</a>
+      </div>
+      <!-- Column 3 -->
+      <div class="col-md-4 mb-4">
+        <h2>Water &amp; Waste</h2>
+        <p>
+          Intel conserves billions of gallons of water annually and collaborates with local communities to restore watersheds. Intel also upcycles and recycles materials to reduce waste and advance a circular economy.
+        </p>
+        <!-- Learn More Button -->
+        <a href="#" class="btn btn-outline-primary">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscription Form -->
+  <section class="container py-4 d-flex flex-column justify-content-center align-items-center">
+    <h2>Subscribe to our Newsletter</h2>
+    <!-- Newsletter subscription form (for beginners: no actual processing) -->
+    <form class="container" style="max-width:600px;">
+      <div class="row w-100">
+        <div class="col-12 col-md mb-3 mb-md-0">
+          <input type="email" class="form-control" id="email" placeholder="Enter your email">
+        </div>
+        <div class="col-12 col-md-4">
+          <button type="submit" class="btn btn-primary w-100">Subscribe</button>
+        </div>
+      </div>
+    </form>
+  </section>
+
+  <section class="footer bg-dark text-white text-center py-3">
+    &copy; 2024 Intel Corporation. All Rights Reserved.
+  </section>
+
 </body>
 </html>
